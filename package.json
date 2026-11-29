@@ -1,0 +1,14 @@
+{
+  "name": "janseva-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JANSEVA AI: report a civic problem and track it (Android)",
+  "scripts": {},
+  "dependencies": {
+    "@capacitor/android": "^7.4.4",
+    "@capacitor/core": "^7.4.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.4"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "appId": "in.janseva.ai",
+  "appName": "JANSEVA AI",
+  "webDir": "www",
+  "backgroundColor": "#0e2a6a",
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  }
+}
